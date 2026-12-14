@@ -1,0 +1,234 @@
+:root {
+  --md-ref-typeface-brand: 'Roboto Flex', 'Noto Sans SC', sans-serif;
+  --md-ref-typeface-plain: 'Roboto Flex', 'Noto Sans SC', sans-serif;
+
+  --md-sys-color-primary: #0B5CAD;
+  --md-sys-color-on-primary: #FFFFFF;
+  --md-sys-color-primary-container: #D6E6FF;
+  --md-sys-color-on-primary-container: #001C3B;
+
+  --md-sys-color-secondary: #515F70;
+  --md-sys-color-on-secondary: #FFFFFF;
+  --md-sys-color-secondary-container: #D5E4F7;
+  --md-sys-color-on-secondary-container: #0E1D2A;
+
+  --md-sys-color-tertiary: #7A5900;
+  --md-sys-color-on-tertiary: #FFFFFF;
+  --md-sys-color-tertiary-container: #FFDF9E;
+  --md-sys-color-on-tertiary-container: #261A00;
+
+  --md-sys-color-error: #BA1A1A;
+  --md-sys-color-on-error: #FFFFFF;
+  --md-sys-color-error-container: #FFDAD6;
+  --md-sys-color-on-error-container: #410002;
+
+  --md-sys-color-surface: #F8F9FA;
+  --md-sys-color-on-surface: #191C1F;
+  --md-sys-color-on-surface-variant: #434A52;
+  --md-sys-color-surface-container-lowest: #FFFFFF;
+  --md-sys-color-surface-container-low: #F1F3F5;
+  --md-sys-color-surface-container: #EAECEF;
+  --md-sys-color-surface-container-high: #E3E6EA;
+  --md-sys-color-surface-container-highest: #DCE0E5;
+  --md-sys-color-surface-dim: #D8DCE1;
+  --md-sys-color-surface-bright: #F8F9FA;
+
+  --md-sys-color-outline: #6F7780;
+  --md-sys-color-outline-variant: #C5CBD3;
+  --md-sys-color-inverse-surface: #2C3035;
+  --md-sys-color-inverse-on-surface: #EFF1F4;
+  --md-sys-color-inverse-primary: #9ECAFF;
+
+  --md-sys-typescale-headline-medium-size: 1.75rem;
+  --md-sys-typescale-headline-medium-line-height: 2.25rem;
+  --md-sys-typescale-headline-medium-weight: 500;
+
+  --md-sys-typescale-headline-small-size: 1.5rem;
+  --md-sys-typescale-headline-small-line-height: 2rem;
+  --md-sys-typescale-headline-small-weight: 500;
+
+  --md-sys-typescale-title-large-size: 1.375rem;
+  --md-sys-typescale-title-large-line-height: 1.75rem;
+  --md-sys-typescale-title-large-weight: 500;
+
+  --md-sys-typescale-title-medium-size: 1rem;
+  --md-sys-typescale-title-medium-line-height: 1.5rem;
+  --md-sys-typescale-title-medium-weight: 500;
+
+  --md-sys-typescale-title-small-size: 0.875rem;
+  --md-sys-typescale-title-small-line-height: 1.25rem;
+  --md-sys-typescale-title-small-weight: 500;
+
+  --md-sys-typescale-body-large-size: 1rem;
+  --md-sys-typescale-body-large-line-height: 1.5rem;
+  --md-sys-typescale-body-large-weight: 400;
+
+  --md-sys-typescale-body-medium-size: 0.875rem;
+  --md-sys-typescale-body-medium-line-height: 1.375rem;
+  --md-sys-typescale-body-medium-weight: 400;
+
+  --md-sys-typescale-body-small-size: 0.75rem;
+  --md-sys-typescale-body-small-line-height: 1.125rem;
+  --md-sys-typescale-body-small-weight: 400;
+
+  --md-sys-typescale-label-large-size: 0.875rem;
+  --md-sys-typescale-label-large-line-height: 1.25rem;
+  --md-sys-typescale-label-large-weight: 500;
+
+  --md-sys-typescale-label-medium-size: 0.75rem;
+  --md-sys-typescale-label-medium-line-height: 1rem;
+  --md-sys-typescale-label-medium-weight: 500;
+
+  --md-sys-shape-corner-none: 0px;
+  --md-sys-shape-corner-extra-small: 4px;
+  --md-sys-shape-corner-small: 8px;
+  --md-sys-shape-corner-medium: 12px;
+  --md-sys-shape-corner-large: 16px;
+  --md-sys-shape-corner-extra-large: 28px;
+  --md-sys-shape-corner-full: 9999px;
+
+  --md-sys-spacing-xxs: 4px;
+  --md-sys-spacing-xs: 8px;
+  --md-sys-spacing-sm: 12px;
+  --md-sys-spacing-md: 16px;
+  --md-sys-spacing-lg: 24px;
+  --md-sys-spacing-xl: 32px;
+
+  --md-sys-motion-easing-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-easing-emphasized-decelerate: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --md-sys-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-duration-short2: 100ms;
+  --md-sys-motion-duration-short4: 200ms;
+  --md-sys-motion-duration-medium2: 300ms;
+  --md-sys-motion-duration-medium4: 400ms;
+}
+
+[data-theme='dark'] {
+  --md-sys-color-primary: #9ECAFF;
+  --md-sys-color-on-primary: #00315E;
+  --md-sys-color-primary-container: #004785;
+  --md-sys-color-on-primary-container: #D6E6FF;
+
+  --md-sys-color-secondary: #B9C7DA;
+  --md-sys-color-on-secondary: #243240;
+  --md-sys-color-secondary-container: #3A4858;
+  --md-sys-color-on-secondary-container: #D5E4F7;
+
+  --md-sys-color-tertiary: #F2C049;
+  --md-sys-color-on-tertiary: #402D00;
+  --md-sys-color-tertiary-container: #5C4300;
+  --md-sys-color-on-tertiary-container: #FFDF9E;
+
+  --md-sys-color-error: #FFB4AB;
+  --md-sys-color-on-error: #690005;
+  --md-sys-color-error-container: #93000A;
+  --md-sys-color-on-error-container: #FFDAD6;
+
+  --md-sys-color-surface: #16181A;
+  --md-sys-color-on-surface: #E6E8EB;
+  --md-sys-color-on-surface-variant: #B8BFC7;
+  --md-sys-color-surface-container-lowest: #111214;
+  --md-sys-color-surface-container-low: #1D1F22;
+  --md-sys-color-surface-container: #222529;
+  --md-sys-color-surface-container-high: #2B2E33;
+  --md-sys-color-surface-container-highest: #34383E;
+  --md-sys-color-surface-dim: #16181A;
+  --md-sys-color-surface-bright: #3B3F46;
+
+  --md-sys-color-outline: #8C949E;
+  --md-sys-color-outline-variant: #434952;
+  --md-sys-color-inverse-surface: #E6E8EB;
+  --md-sys-color-inverse-on-surface: #2C3035;
+  --md-sys-color-inverse-primary: #0B5CAD;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+figure,
+blockquote {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background: var(--md-sys-color-surface);
+  color: var(--md-sys-color-on-surface);
+  font-family: var(--md-ref-typeface-plain);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--md-sys-color-surface);
+  color: var(--md-sys-color-on-surface);
+  line-height: var(--md-sys-typescale-body-medium-line-height);
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+  color: inherit;
+}
+
+dialog {
+  margin: auto;
+}
+
+:focus-visible {
+  outline: 2px solid var(--md-sys-color-primary);
+  outline-offset: 2px;
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+}
+
+.tabular-num {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
